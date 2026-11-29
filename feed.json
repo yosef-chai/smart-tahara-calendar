@@ -1,18 +1,4 @@
 {
   "schema": 1,
-  "messages": [
-    {
-      "id": "e2e-test-mx1xu4go",
-      "title": "הודעת בדיקה",
-      "body": "![הנפשה](images/f0f586ed4f3d5e297c2bfe050658e0bff04a7e2930c18e1cc203942b004947b1.webp)\n\nבדיקה **בלבד**.\n\n| א | ב |\n|---|---|\n| 1 | 2 |",
-      "start": "2026-11-29T14:34:36Z",
-      "end": "2026-11-29T15:32:06Z",
-      "platforms": [
-        "windows"
-      ],
-      "versions": {
-        "kind": "all"
-      }
-    }
-  ]
+  "messages": []
 }
