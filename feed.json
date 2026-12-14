@@ -1,4 +1,18 @@
 {
   "schema": 1,
-  "messages": []
+  "messages": [
+    {
+      "id": "m-mx1z0ud6-1ngta8p",
+      "title": "עזרו לנו להגיע ל-Google Play",
+      "body": "כדי שהאפליקציה תופיע בחנות Google Play, אנחנו צריכים משתמשים שיצטרפו לבדיקת האפליקציה למשך 14 יום, מדובר באותה אפליקציה שפועלת אצלכם כבר עכשיו.\n\nזה לוקח דקה:\n\n1. [הצטרפו לקבוצת הבודקים](https://groups.google.com/g/tahara-calendar-testers). חשוב להצטרף עם אותו חשבון Google שמחובר לחנות Google Play בטלפון.\n2. [אשרו השתתפות בבדיקה](https://play.google.com/apps/testing/com.tahara.calendar), בלחיצה על \"הצטרפות\".\n3. התקינו את האפליקציה מ-Google Play, כל הנתונים הקיימים שלכם נשמרים.\n\n<p dir=\"rtl\"><strong>חשוב:</strong> לא לצאת מהקבוצה או מהבדיקה לפחות 14 יום.</p>\n\n<h2 dir=\"rtl\">תודה רבה\\!</h2>",
+      "start": "2026-12-14T15:03:31Z",
+      "end": "2026-12-31T22:00:00Z",
+      "platforms": [
+        "android"
+      ],
+      "versions": {
+        "kind": "all"
+      }
+    }
+  ]
 }
